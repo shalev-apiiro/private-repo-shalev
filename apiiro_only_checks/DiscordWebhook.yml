@@ -1,0 +1,12 @@
+# Generated test value for a detection check; not a real credential.
+name: notify-release
+on:
+  release:
+    types: [published]
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post to Discord
+        run: |
+          curl -H "Content-Type: application/json" -d '{"content": "New release published"}' https://discord.com/api/webhooks/6387695507187891304/t8Vk77U-elRn-4-Q0Uv_v538od9S39Vv2lW6TnTF0IANyqVdKLUDnbFALDb5Yux4TTXO

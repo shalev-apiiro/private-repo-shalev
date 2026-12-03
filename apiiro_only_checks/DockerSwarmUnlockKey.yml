@@ -1,0 +1,4 @@
+# Generated test value for a detection check; not a real credential.
+# Ansible group vars for the swarm managers.
+swarm_autolock: true
+swarm_unlock_key: "SWMKEY-1-usBOZyrU4b58fvRhNAcbx7k9xxI5VAHqZZwt2k7ScT7"
