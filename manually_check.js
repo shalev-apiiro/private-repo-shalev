@@ -2,3 +2,9 @@
 module.exports = {
   clientSecret: process.env.OKTA_CHR_CLIENT_SECRET || "dM8HEZbedGy3ZrdrBK9S8OIOsz4xoaW6Scntv7O7",
 };
+
+// From: Without FF — Apiiro only (GoogleCaptcha)
+const RECAPTCHA_KEY = "9LdKrtYYBBBBBGi1c1WAq0_8r8n6tBpRv3WtSNo1";
+
+// Same key with the 6L prefix
+const RECAPTCHA_KEY_6L = "6LdKrtYYBBBBBGi1c1WAq0_8r8n6tBpRv3WtSNo1";
