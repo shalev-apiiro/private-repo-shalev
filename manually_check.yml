@@ -9,3 +9,19 @@ LaunchDarkly__SdkKey: 'sdk-32eca589-b91a-41e8-9f8b-4sa03ca736c8'
 
 # Same key, hex only
 LaunchDarkly__SdkKey: 'sdk-32eca589-b91a-41e8-9f8b-4fa03ca736c8'
+
+# From: Without FF — Apiiro only (Office365)
+Items: |-
+    =Filter(
+
+    Office365Groups.ListGroupMembers(
+
+    "bd294919-4d02-4fae-a86e-f78b4ebcc9ac",
+
+    {'$top': 999}
+
+    ).value,
+
+    !IsBlank(displayName)
+
+    )
