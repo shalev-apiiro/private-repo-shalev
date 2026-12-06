@@ -6,3 +6,6 @@ LaunchDarkly__SdkKey: 'sdk-32eca589-b91a-31e8-9f8b-4sa03ca736c8'
 
 # Same key with a UUID v4 third block
 LaunchDarkly__SdkKey: 'sdk-32eca589-b91a-41e8-9f8b-4sa03ca736c8'
+
+# Same key, hex only
+LaunchDarkly__SdkKey: 'sdk-32eca589-b91a-41e8-9f8b-4fa03ca736c8'
