@@ -1,0 +1,8 @@
+{
+  "type": "authorized_user",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "refresh_token": "1//0g2W6LQphthPbkCgYIARAAGBASNwF-L9IrVO-842B3kQTirsrKnMsG3tUSWbZ72NgvY_JySbYosffchUN0EqXHE4v05UwVIECQNN",
+  "scopes": [
+    "https://www.googleapis.com/auth/drive.readonly"
+  ]
+}

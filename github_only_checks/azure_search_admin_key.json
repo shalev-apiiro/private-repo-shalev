@@ -1,0 +1,12 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information"
+    }
+  },
+  "Search": {
+    "ServiceEndpoint": "https://acme-catalog-search.search.windows.net",
+    "IndexName": "products-v3",
+    "AdminKey": "5r4025BIXY3ERrjED5RgcEFPmcnhl039fHDMlUuGYmAzSeD30zMW"
+  }
+}

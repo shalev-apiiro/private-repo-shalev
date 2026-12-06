@@ -1,0 +1,10 @@
+# Generated test value for a detection check; not a real credential.
+name: notify-release
+on:
+  release:
+    types: [published]
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -X POST -H 'Content-Type: application/json' -d '{"version":"${{ github.ref_name }}"}' https://hooks.slack.com/triggers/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
