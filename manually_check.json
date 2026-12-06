@@ -2,3 +2,19 @@
 {
   "OscpClientSecret": "hdE8Q~K2aiMvwpxaSuTn.xO029of5cnKtU~zBcfU"
 }
+
+// From: Without FF — Apiiro only (AzureSubscriptionKey)
+{
+  "headers": {
+    "X-APIM-FPS": "7534e868-377f-4356-7cd1-e0450d6f3634",
+    "Content-Type": "application/json"
+  }
+}
+
+// Same value as an Ocp-Apim-Subscription-Key header, without dashes
+{
+  "headers": {
+    "Ocp-Apim-Subscription-Key": "7534e868377f43567cd1e0450d6f3634",
+    "Content-Type": "application/json"
+  }
+}
