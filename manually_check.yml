@@ -1,2 +1,8 @@
 # From: Without FF — GitHub did not detect
 webhookURI: "https://some.webhook.office.com/webhookb2/e0400d9d-a4fb-4758-b578-cddcb3fab8c9@4528808b-8a46-426b-8f87-051a36bb2f23/IncomingWebhook/3ee3b58b722a4d21ab7f92e0b7f0478c/0cb34b03-a78b-428a-a87f-67dd26c82d94"
+
+# From: Without FF — Apiiro only (LaunchDarklyAccessKey)
+LaunchDarkly__SdkKey: 'sdk-32eca589-b91a-31e8-9f8b-4sa03ca736c8'
+
+# Same key with a UUID v4 third block
+LaunchDarkly__SdkKey: 'sdk-32eca589-b91a-41e8-9f8b-4sa03ca736c8'
