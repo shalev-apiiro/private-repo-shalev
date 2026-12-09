@@ -3,3 +3,6 @@
 
 # From: Without FF — Apiiro only (DatadogApiKey)
 DATADOG_API_KEY = "68d34f59ac9aaed090e1a8536c301f6b"
+
+# From: Without FF — Apiiro only (ConfluentApiKey)
+repo = "AIS-NSD-CONFLUENTCLOUD-SERVICEDISCOVERY, main-development, https://github.com/example-enterprise/AIS-WRE-CONFLUENTCLOUD-SERVICEDISCOVERY"

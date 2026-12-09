@@ -18,3 +18,9 @@
     "Content-Type": "application/json"
   }
 }
+
+// From: Without FF — Apiiro only (ConfluentApiKey)
+{
+  "repo": "AIS-NSD-CONFLUENTCLOUD-SERVICEDISCOVERY, main-development, https://github.com/example-enterprise/AIS-WRE-CONFLUENTCLOUD-SERVICEDISCOVERY",
+  "owner": "platform"
+}
