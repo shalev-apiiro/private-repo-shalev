@@ -10,3 +10,6 @@ curl -H "Ocp-Apim-Subscription-Key: 7534e868377f43567cd1e0450d6f3634" https://ap
 
 # From: Without FF — Apiiro only (DatadogApiKey)
 export DATADOG_API_KEY="68d34f59ac9aaed090e1a8536c301f6b"
+
+# From: Without FF — Apiiro only (SonarSourceGenericToken)
+dotnet sonarscanner end /d:sonar.login="fa3bfeb8dc454728e7b76e32a780df7d3c7755bb"

@@ -25,3 +25,7 @@ Items: |-
     !IsBlank(displayName)
 
     )
+---
+# From: Without FF — Apiiro only (SonarSourceGenericToken)
+steps:
+  - script: dotnet sonarscanner end /d:sonar.login="fa3bfeb8dc454728e7b76e32a780df7d3c7755bb"
