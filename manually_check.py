@@ -6,3 +6,8 @@ DATADOG_API_KEY = "68d34f59ac9aaed090e1a8536c301f6b"
 
 # From: Without FF — Apiiro only (ConfluentApiKey)
 repo = "AIS-NSD-CONFLUENTCLOUD-SERVICEDISCOVERY, main-development, https://github.com/example-enterprise/AIS-WRE-CONFLUENTCLOUD-SERVICEDISCOVERY"
+
+# From: Apiiro only (SentryToken)
+FILE_HASHES = {
+    "context/source/repositories/gf-analytics-knowledge/snowflake/views/asot-regulatory/broker/customs-usentryheader.md": "950456c780c6bbeea423aebe2c5a492a7eb0f052a4333028a02a6cfe9f721a63",
+}
