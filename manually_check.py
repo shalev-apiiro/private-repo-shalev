@@ -11,3 +11,6 @@ repo = "AIS-NSD-CONFLUENTCLOUD-SERVICEDISCOVERY, main-development, https://githu
 FILE_HASHES = {
     "context/source/repositories/gf-analytics-knowledge/snowflake/views/asot-regulatory/broker/customs-usentryheader.md": "950456c780c6bbeea423aebe2c5a492a7eb0f052a4333028a02a6cfe9f721a63",
 }
+
+# From: The rest (GoogleApiKey)
+current_key = "AIzaSyBzPETKWzyHFTOP7Mz72c67WkXIj05qv2I"
