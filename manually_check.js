@@ -8,3 +8,8 @@ const RECAPTCHA_KEY = "9LdKrtYYBBBBBGi1c1WAq0_8r8n6tBpRv3WtSNo1";
 
 // Same key with the 6L prefix
 const RECAPTCHA_KEY_6L = "6LdKrtYYBBBBBGi1c1WAq0_8r8n6tBpRv3WtSNo1";
+
+// From: Without FF — Apiiro only (ZapApiKey)
+const zapConfig = {
+  zapApiKey: "v8gh1balpqaw1pcc329tn6ffk2",
+};
