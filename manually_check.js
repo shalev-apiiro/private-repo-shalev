@@ -18,3 +18,8 @@ const zapConfig = {
 const manuallyCheckSalesforceTokenHeaders = {
   access_token: "00A4K0000007nfY!DJwBQBFCZq63G9RbgXi0gf7OcdtjW.KgXs5CPBYprmQhchrYcfQ4IYZgAvG5rIP_ecpMwvndcDUZbDdQ8KAKKabPivyFBzq2",
 };
+
+// From: Without FF — Apiiro only (Auth0ClientSecret)
+const auth0Config = {
+  AUTH0_CLIENT_SECRET: "y-8aIjHGlxtNbeCERR6P-DYvR6GXc4baTcVo_xaZ0hMlRvh9g5HyT83F0CMIR6Eb",
+};
