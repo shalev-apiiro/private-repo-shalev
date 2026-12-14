@@ -34,3 +34,8 @@ const browserstackConfig = {
 const contentfulConfig = {
   CONTENTFUL_API_KEY: "M-cLt2u-V_NTYRRE_FUl4_QRaEZPYDBEjfjeCw57lwI",
 };
+
+// From: secrets_benchmark — Apiiro only (FacebookOAuth). Made-up value in the real shape: 32 hex
+const facebookConfig = {
+  facebook_secret: "8521f127bfe9c8f37d715eebf6259a24",
+};

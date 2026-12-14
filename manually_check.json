@@ -74,3 +74,8 @@
     "fs.azure.account.key.contosotelemetrystg.blob.core.windows.net": "rIhRvOzrrIhY2iKvMkY0ZH9KwSfLPgz2TYxkxXKq1f2JYYNSgCTJ0pzrhmwNdcUAl6EFbnQFjKoQ+AStTZR/8R=="
   }
 }
+
+// From: secrets_benchmark — Apiiro only (FacebookOAuth). Made-up value in the real shape: 32 hex
+{
+  "facebook_secret": "8521f127bfe9c8f37d715eebf6259a24"
+}
