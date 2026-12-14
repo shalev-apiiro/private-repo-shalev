@@ -11,3 +11,8 @@ class ManuallyCheckSalesforceToken {
         builder.header("access_token", "00A4K0000007nfY!DJwBQBFCZq63G9RbgXi0gf7OcdtjW.KgXs5CPBYprmQhchrYcfQ4IYZgAvG5rIP_ecpMwvndcDUZbDdQ8KAKKabPivyFBzq2");
     }
 }
+
+// From: Without FF — Apiiro only (NewRelic). Made-up value in the real shape: AA + 40 hex
+class ManuallyCheckNewRelic {
+    static final String NEW_RELIC_TOKEN = "AA0bddb99a9f6456aba2b9f4d3b5ed1103c0be69e2";
+}
