@@ -13,3 +13,8 @@ const RECAPTCHA_KEY_6L = "6LdKrtYYBBBBBGi1c1WAq0_8r8n6tBpRv3WtSNo1";
 const zapConfig = {
   zapApiKey: "v8gh1balpqaw1pcc329tn6ffk2",
 };
+
+// From: Without FF — Apiiro only (SalesforceAccessToken)
+const manuallyCheckSalesforceTokenHeaders = {
+  access_token: "00A4K0000007nfY!DJwBQBFCZq63G9RbgXi0gf7OcdtjW.KgXs5CPBYprmQhchrYcfQ4IYZgAvG5rIP_ecpMwvndcDUZbDdQ8KAKKabPivyFBzq2",
+};
