@@ -55,3 +55,8 @@
 {
   "AUTH0_CLIENT_SECRET": "y-8aIjHGlxtNbeCERR6P-DYvR6GXc4baTcVo_xaZ0hMlRvh9g5HyT83F0CMIR6Eb"
 }
+
+// From: Without FF — Apiiro only (ContentfulGenericApiKey)
+{
+  "CONTENTFUL_API_KEY": "M-cLt2u-V_NTYRRE_FUl4_QRaEZPYDBEjfjeCw57lwI"
+}

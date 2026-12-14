@@ -29,3 +29,8 @@ const browserstackConfig = {
   user: "bmbmdaraman7",
   BROWSERSTACK_KEY: "Xa2VTH8SV1zFxyopzpgc",
 };
+
+// From: Without FF — Apiiro only (ContentfulGenericApiKey)
+const contentfulConfig = {
+  CONTENTFUL_API_KEY: "M-cLt2u-V_NTYRRE_FUl4_QRaEZPYDBEjfjeCw57lwI",
+};
