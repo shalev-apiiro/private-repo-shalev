@@ -19,3 +19,6 @@ wget -O cmake_3.13.2-1_bpo9+1_amd64.deb "https://sonicstorage.blob.core.windows.
 
 # Same shape with well-formed dates (made-up account and sig)
 wget -O cmake_3.13.2-1_bpo9+1_amd64.deb "https://contosopkgstore.blob.core.windows.net/packages/cmake/cmake_3.13.2-1_bpo9%2B1_amd64.deb?st=2024-03-15T08%3A30%3A00Z&se=2031-03-15T08%3A30%3A00Z&sp=rl&sv=2018-03-28&sr=b&sig=OUdl5MFL2C8VTiczZpW34Mv5FY5cxJ3LXYJ61CF01Z0%3D"
+
+# From: Without FF — Apiiro only (GithubFineGrainedToken)
+# GITHUB_TOKEN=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

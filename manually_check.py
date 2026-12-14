@@ -14,3 +14,6 @@ FILE_HASHES = {
 
 # From: The rest (GoogleApiKey)
 current_key = "AIzaSyBzPETKWzyHFTOP7Mz72c67WkXIj05qv2I"
+
+# From: Without FF — Apiiro only (GithubFineGrainedToken)
+GITHUB_TOKEN = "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"
