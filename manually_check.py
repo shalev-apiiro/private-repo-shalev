@@ -20,3 +20,6 @@ GITHUB_TOKEN = "github_pat_22CDIQKKQ0TiJsSSIlfXLf_7U07JroZ4peZ1K4UCXnNVe9SW5DezQ
 
 # From: Without FF — Apiiro only (ContentfulGenericApiKey)
 _CONTENTFUL_API_KEY_DEFAULT = "M-cLt2u-V_NTYRRE_FUl4_QRaEZPYDBEjfjeCw57lwI"
+
+# From: secrets_benchmark — Apiiro only (AzureSecret)
+spark.conf.set("fs.azure.account.key.prodgeotabtelematstgacct.blob.core.windows.net","LKdW/yosSt6LVecIYW4DyZxOj2TDl7EdfX39hy/sgYYfGEw1SCteDojQDDP4QzDlu+DB/n1bLOCr+AFz4VQEaE==")

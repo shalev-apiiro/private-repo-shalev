@@ -60,3 +60,10 @@
 {
   "CONTENTFUL_API_KEY": "M-cLt2u-V_NTYRRE_FUl4_QRaEZPYDBEjfjeCw57lwI"
 }
+
+// From: secrets_benchmark — Apiiro only (AzureSecret)
+{
+  "spark_conf": {
+    "fs.azure.account.key.prodgeotabtelematstgacct.blob.core.windows.net": "LKdW/yosSt6LVecIYW4DyZxOj2TDl7EdfX39hy/sgYYfGEw1SCteDojQDDP4QzDlu+DB/n1bLOCr+AFz4VQEaE=="
+  }
+}
