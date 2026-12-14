@@ -38,3 +38,6 @@ NEW_RELIC_LICENSE_KEY: "23c62da55b4f862cdab9F580c62abc6dBABBNRAL"
 ---
 # From: Without FF — Apiiro only (AzureSasToken)
 cmake_package_url: "https://sonicstorage.blob.core.windows.net/packages/cmake/cmake_3.13.2-1_bpo9%2B1_amd64.deb?st=2021-04-287T02%3A27%3A21Z&se=2200-04-26T18%3A00%3B00X&sp=rl&sv=2018-03-28&sr=b&sig=4MLNNDBQYxrANESbfLn6xANU42yJ7GIP5nvkFSnITKY%3D"
+---
+# Same shape with well-formed dates (made-up account and sig)
+cmake_package_url: "https://contosopkgstore.blob.core.windows.net/packages/cmake/cmake_3.13.2-1_bpo9%2B1_amd64.deb?st=2024-03-15T08%3A30%3A00Z&se=2031-03-15T08%3A30%3A00Z&sp=rl&sv=2018-03-28&sr=b&sig=OUdl5MFL2C8VTiczZpW34Mv5FY5cxJ3LXYJ61CF01Z0%3D"
