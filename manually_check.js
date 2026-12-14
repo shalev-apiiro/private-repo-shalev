@@ -23,3 +23,9 @@ const manuallyCheckSalesforceTokenHeaders = {
 const auth0Config = {
   AUTH0_CLIENT_SECRET: "y-8aIjHGlxtNbeCERR6P-DYvR6GXc4baTcVo_xaZ0hMlRvh9g5HyT83F0CMIR6Eb",
 };
+
+// From: Without FF — Apiiro only (BrowserStackAccessKey)
+const browserstackConfig = {
+  user: "bmbmdaraman7",
+  BROWSERSTACK_KEY: "Xa2VTH8SV1zFxyopzpgc",
+};

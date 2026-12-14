@@ -22,3 +22,6 @@ wget -O cmake_3.13.2-1_bpo9+1_amd64.deb "https://contosopkgstore.blob.core.windo
 
 # From: Without FF — Apiiro only (GithubFineGrainedToken)
 # GITHUB_TOKEN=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
+
+# From: Without FF — Apiiro only (BrowserStackAccessKey)
+externalDevicesVariables="BROWSERSTACK_USER=bmbmdaraman7 BROWSERSTACK_KEY=Xa2VTH8SV1zFxyopzpgc HEADLESS=false"
