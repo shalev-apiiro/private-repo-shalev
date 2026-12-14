@@ -18,3 +18,9 @@ public class ManuallyCheckSalesforceToken
         _client.DefaultRequestHeaders.Add("access_token", "00A4K0000007nfY!DJwBQBFCZq63G9RbgXi0gf7OcdtjW.KgXs5CPBYprmQhchrYcfQ4IYZgAvG5rIP_ecpMwvndcDUZbDdQ8KAKKabPivyFBzq2");
     }
 }
+
+// From: Without FF — Apiiro only (OktaApiToken)
+public class ManuallyCheckOktaApiToken
+{
+    private readonly string OktaApiKey = "00lY_TpKO_3x5rhpb9kQQEwcymJx9Q1JDXr2KsB30X";
+}
