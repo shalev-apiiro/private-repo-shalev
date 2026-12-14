@@ -13,3 +13,6 @@ export DATADOG_API_KEY="68d34f59ac9aaed090e1a8536c301f6b"
 
 # From: Without FF — Apiiro only (SonarSourceGenericToken)
 dotnet sonarscanner end /d:sonar.login="fa3bfeb8dc454728e7b76e32a780df7d3c7755bb"
+
+# From: Without FF — Apiiro only (AzureSasToken)
+wget -O cmake_3.13.2-1_bpo9+1_amd64.deb "https://sonicstorage.blob.core.windows.net/packages/cmake/cmake_3.13.2-1_bpo9%2B1_amd64.deb?st=2021-04-287T02%3A27%3A21Z&se=2200-04-26T18%3A00%3B00X&sp=rl&sv=2018-03-28&sr=b&sig=4MLNNDBQYxrANESbfLn6xANU42yJ7GIP5nvkFSnITKY%3D"
