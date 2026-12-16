@@ -39,3 +39,8 @@ const contentfulConfig = {
 const facebookConfig = {
   facebook_secret: "8521f127bfe9c8f37d715eebf6259a24",
 };
+
+// From: secrets_benchmark — Apiiro only (GoogleCaptcha), a made-up site key in the real 6L shape
+export const config = {
+  CAPTCHA_SITE_KEY: env.CAPTCHA_SITE_KEY ?? '6LZNEkAAAAA8p33mxrtWBZLo-egxSv0KqmbhIYea',
+};

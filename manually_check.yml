@@ -58,3 +58,7 @@ env:
 artifactory:
   username: "ci-user"
   password: "AKCp8jQcoDy2bsSWkDAUQKXLDPDc7NYRdmseFLRc2qDkypn7rrCbJpsDDyMwaykVL6FWysJyy"
+---
+# From: secrets_benchmark — Apiiro only (GoogleCaptcha), a made-up site key in the real 6L shape
+captcha:
+  site_key: "6LZNEkAAAAA8p33mxrtWBZLo-egxSv0KqmbhIYea"
