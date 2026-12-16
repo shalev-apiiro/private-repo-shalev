@@ -1,3 +1,10 @@
 <!-- From: Without FF — GitHub detected -->
 <meta-data
     android:value="AIzaSyDte_moP-zlZGJt1TblwbfygQ7io6MNfuU"/>
+
+<!-- From: secrets_benchmark — Apiiro only (JFrogArtifactoryApiKey) -->
+<server>
+  <id>artifactory</id>
+  <username>ci-user</username>
+  <password>AKCp8jQcoDy2bsSWkDAUQKXLDPDc7NYRdmseFLRc2qDkypn7rrCbJpsDDyMwaykVL6FWysJyy</password>
+</server>

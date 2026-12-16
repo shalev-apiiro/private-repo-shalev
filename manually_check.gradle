@@ -1,0 +1,10 @@
+// From: secrets_benchmark — Apiiro only (JFrogArtifactoryApiKey)
+repositories {
+    maven {
+        url 'https://artifactory.example.com/artifactory/libs-release'
+        credentials {
+            username 'ci-user'
+            password 'AKCp8jQcoDy2bsSWkDAUQKXLDPDc7NYRdmseFLRc2qDkypn7rrCbJpsDDyMwaykVL6FWysJyy'
+        }
+    }
+}
